@@ -1,0 +1,3 @@
+touch server.js
+touch .env
+touch src/models/User.js
